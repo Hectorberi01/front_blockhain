@@ -84,8 +84,8 @@ export default function RegisterPage() {
       phoneHash,
       password,
       metadata: {
-        firstName,
-        lastName,
+        firstName: firstName,
+        lastName: lastName,
       },
     };
 

@@ -1,7 +1,7 @@
 import { ApiResponse, BeneficiaryData, TransactionData, UserProfile, WalletData } from "./types/types"
 
-const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL || "http://localhost:3001"
-const USE_MOCK_DATA = !process.env.NEXT_PUBLIC_API_BASE_URL || process.env.NEXT_PUBLIC_API_BASE_URL === ""
+const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL || "https://bakendblockchain.onrender.com"
+const USE_MOCK_DATA = !process.env.NEXT_PUBLIC_API_BASE_URL
 
 
 
