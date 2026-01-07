@@ -11,7 +11,7 @@ export const UserService = {
     country: string;
     phoneHash: string;
     password: string;
-    metadata?: string;
+    metadata?: { firstName?: string; lastName?: string };
   }) => api.post("/api/users/create", data),
 
   getAll: (offset = 0, limit = 10) =>

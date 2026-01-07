@@ -83,10 +83,10 @@ export default function RegisterPage() {
       country,
       phoneHash,
       password,
-      metadata: JSON.stringify({
+      metadata: {
         firstName,
         lastName,
-      }),
+      },
     };
 
     console.log("➡️ Payload register :", payload);
